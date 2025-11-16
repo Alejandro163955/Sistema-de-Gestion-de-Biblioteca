@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Form</title>
+</head>
+<body>
+    <h2>Formulario de Prueba Directo</h2>
+    
+    <form method="POST" action="register.php">
+        <div>
+            <label>Username:</label>
+            <input type="text" name="username" value="testuser" required>
+        </div>
+        <div>
+            <label>Email:</label>
+            <input type="email" name="email" value="test@test.com" required>
+        </div>
+        <div>
+            <label>Full Name:</label>
+            <input type="text" name="full_name" value="Test User" required>
+        </div>
+        <div>
+            <label>Password:</label>
+            <input type="password" name="password" value="123456" required>
+        </div>
+        <button type="submit">Enviar a register.php</button>
+    </form>
+
+    <hr>
+
+    <form method="POST" action="debug_form.php">
+        <div>
+            <label>Test Field:</label>
+            <input type="text" name="test_field" value="valor de prueba">
+        </div>
+        <button type="submit">Enviar a debug_form.php</button>
+    </form>
+</body>
+</html>
